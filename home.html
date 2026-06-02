@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="caixa-login">
+    <h1>Bem-vinda ao sitema</h1>
+
+    <button onclick="irLogin()">Login</button>
+    <button onclick="irCadastro()">Cadastro</button>
+    <button class="secundario" onclick="irSobre()">Sobre</button>
+    <button class="secundario" onclick="irContato()">Contato</button>
+</div>
+
+<script>
+    function irLogin() {
+        window.location.href = "index.html";
+    }
+
+    function irCadastro() {
+        window.location.href = "cadastro.html";
+    }
+
+    function irSobre() {
+        window.location.href = "sobre.html";
+    }
+
+    function irContato() {
+        window.location.href = "contato.html";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+ <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vinda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="caixa-login">
+        <h1 id="titulo"></h1>
+        <P>Você entrou no sistema com sucesso! </P>
+
+        <button class="secundario" onclick="sair()">Sair</button>
+    </div>
+
+    <script>
+        let nome = localStorage.getItem("nomelogado");
+        document.getElementById("titulo").textContent = "Bem-vinda, " + nome + "!";
+
+        function sair() {
+            window.location.href = "home.html";
+        }
+    </script>
+
+</body>
+</html>

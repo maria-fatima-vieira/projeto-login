@@ -1,0 +1,70 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.caixa-login {
+    background: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    animation: aparecer 0.8s ease;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+#mensagem {
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+    opacity: 1;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #1a5ed8;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+button.secundario {
+    background: #cccccc;
+    color: #333;
+}
+
+button.secundario:hover {
+    background: #b3b3b3;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
